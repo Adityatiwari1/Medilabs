@@ -2,7 +2,7 @@
 
 **Title:** Borosilicate 3.3 Laboratory Glassware: 7 Critical Specifications to Verify and Mistakes to Avoid
 **Focus Keyword:** borosilicate 3.3 laboratory glassware
-**Permalink:** borosilicate-laboratory-glassware
+**Permalink:** borosilicate-3-3-laboratory-glassware
 **Category:** Materials and Specifications
 **Tags:** borosilicate 3.3, laboratory glassware, chemical resistance, thermal shock, ISO 3585, ISO 719, ASTM E438
 
