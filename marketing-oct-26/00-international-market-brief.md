@@ -68,7 +68,7 @@ Prepared 3 Oct 2026. Focus markets: United States and China. Website reviewed: m
 | Blog | Focus keyword | Permalink | Suggested date | Overlap managed with |
 |---|---|---|---|---|
 | 33 | NABL accredited calibration | /blog/nabl-accredited-calibration | Tue 6 Oct | Blog 20 (tolerance classes) and blog 02 (Class A vs B). Different intent: accreditation and certificates, not tolerance values |
-| 34 | borosilicate 3.3 laboratory glassware | /blog/borosilicate-laboratory-glassware | Thu 8 Oct | Blogs 04 and 17 (borosilicate). Different intent: buyer specification checklist and authenticity tests |
+| 34 | borosilicate 3.3 laboratory glassware | /blog/borosilicate-3-3-laboratory-glassware | Thu 8 Oct | Blogs 04 and 17 (borosilicate). Different intent: buyer specification checklist and authenticity tests |
 | 35 | international laboratory glassware supply | /blog/international-laboratory-glassware-supply | Tue 13 Oct | Blogs 06, 28, 30. Different intent: export due diligence, HS code, Incoterms, USA and China notes |
 | 36 | private label laboratory glassware | /blog/private-label-laboratory-glassware | Thu 15 Oct | Blog 09 (OEM laboratory glassware). Links to blog 09 and covers the launch steps rather than the manufacturing concept |
 | 37 | laboratory glassware quality checks | /blog/laboratory-glassware-quality-checks | Tue 20 Oct | Blogs 12 and 18. Different intent: pre-dispatch inspections |

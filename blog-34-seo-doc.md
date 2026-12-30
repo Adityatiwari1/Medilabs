@@ -28,9 +28,9 @@ Borosilicate 3.3 Laboratory Glassware: 7 Critical Specifications to Verify and M
 
 ## 3. PERMALINK / URL
 
-`borosilicate-laboratory-glassware`
+`borosilicate-3-3-laboratory-glassware`
 
-**Full URL:** `https://medilabexports.com/blog/borosilicate-laboratory-glassware`
+**Full URL:** `https://medilabexports.com/blog/borosilicate-3-3-laboratory-glassware`
 
 - [x] Focus keyword present in URL
 - [x] Lowercase, hyphens only
@@ -145,7 +145,7 @@ Borosilicate 3.3 laboratory glassware specifications buyers should verify: expan
   "dateModified": "2026-10-08",
   "mainEntityOfPage": {
     "@type": "WebPage",
-    "@id": "https://medilabexports.com/blog/borosilicate-laboratory-glassware"
+    "@id": "https://medilabexports.com/blog/borosilicate-3-3-laboratory-glassware"
   },
   "keywords": "borosilicate 3.3 laboratory glassware, borosilicate 3.3 glass properties, ISO 3585 borosilicate glass, hydrolytic class 1 glassware, thermal shock resistant glassware, high borosilicate glass laboratory, ASTM E438 Type I glass"
 }
@@ -159,7 +159,7 @@ Borosilicate 3.3 laboratory glassware specifications buyers should verify: expan
 |---|---|
 | Focus Keyword | borosilicate 3.3 laboratory glassware |
 | Title | Borosilicate 3.3 Laboratory Glassware: 7 Critical Specifications to Verify and Mistakes to Avoid |
-| Permalink | borosilicate-laboratory-glassware |
+| Permalink | borosilicate-3-3-laboratory-glassware |
 | Word Count | ~3,064 |
 | Reading Level | Professional / B2B |
 | Primary Audience | Laboratory managers, procurement teams, QA staff and distributors comparing glassware suppliers in the USA, China and other export markets |

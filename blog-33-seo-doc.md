@@ -41,7 +41,7 @@ NABL Accredited Calibration: 7 Essential Facts Every Buyer Needs on Class A Volu
 
 ## 4. META DESCRIPTION
 
-NABL accredited calibration explained for Class A volumetric glassware: certificate contents, ISO 17025 scope, ILAC MRA acceptance and how buyers verify it.
+  NABL accredited calibration explained for Class A volumetric glassware: certificate contents, ISO 17025 scope, ILAC MRA acceptance and how buyers verify it.
 
 **Character Count:** 156 characters
 
